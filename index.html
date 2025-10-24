@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en-US"><head>
+<title>PolyTrack</title><meta content="A low-poly racing game with loops, jumps and high speeds, where every millisecond counts." name="description"/><meta content="PolyTrack" property="og:title"/><meta content="A low-poly racing game with loops, jumps and high speeds, where every millisecond counts." property="og:description"/><meta content="website" property="og:type"/><meta content="https://www.kodub.com/apps/polytrack" property="og:url"/><meta content="https://www.kodub.com/apps/polytrack/image" property="og:image"/><meta content="summary_large_image" name="twitter:card"/><meta content="@KodubDev" name="twitter:site"/> <link href="_css_app.css" rel="stylesheet" type="text/css"/>
+<link href="/favicon/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="/favicon/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/favicon/favicon-48x48.png" rel="icon" sizes="48x48" type="image/png"/>
+<link href="/favicon/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="/favicon/favicon-167x167.png" rel="apple-touch-icon" sizes="167x167" type="image/png"/>
+<link href="/favicon/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<noscript>
+<style>
+				#app {
+					display: none;
+				}
+			</style>
+</noscript>
+</head>
+<body>
+<noscript>Error: JavaScript is not supported</noscript>
+<iframe allow="autoplay;fullscreen;vr;xr-spatial-tracking;clipboard-write" id="app" importance="high" sandbox="allow-scripts allow-same-origin allow-top-navigation allow-popups allow-popups-to-escape-sandbox allow-pointer-lock allow-downloads" src="https://app-polytrack.kodub.com/0.5.1/?">Error: iframe is not supported</iframe> <script>
+			var iframe = document.getElementById("app");
+			iframe.addEventListener("load", function() {
+				this.focus();
+			});
+
+			window.addEventListener("message", function(event) {
+				var domain = "https:\/\/app-polytrack.kodub.com";
+				if (event.origin == domain) {
+					if (event.data.hasOwnProperty("replaceState")) {
+						window.history.replaceState(null, "", event.data["replaceState"]);
+					}
+				}
+			});
+		</script>
+</body></html>
